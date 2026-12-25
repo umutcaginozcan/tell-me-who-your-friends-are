@@ -94,6 +94,10 @@ Written for an Apple-silicon Mac (PyTorch `mps` device; `06_encoder.py --device`
 | `scripts/11_gcn.py --seed 0` (also 1 and 2) | Trains a GCN on the same graph |
 | `scripts/12_gcn_decoy.py --phase gain`, `decoy`, `g4` | The GCN mixed with the encoder: clean gain, injected emails, count law |
 | `scripts/13_fresh_decoys.py`, `14_gcn_fresh.py`, `15_g4_own_oracle.py` | Confirmation run on new targets and new injected emails |
+| `scripts/16_paths_train.py --net NN2 --seed 0` (nets `FX`, `XN`, `TXX2`, `NN2`; seeds 0 to 2) | Trains a two-layer graph network on one GRTE-style path (email-email, email-word and word-word graphs) on top of the frozen encoder |
+| `scripts/17_paths_attack.py --net NN2 --seed 0` | Injects the written emails into a path model and records the score after each one |
+| `scripts/18_paths_clean.py` | Accuracy without attack for every path, against the encoder, Naive Bayes and logistic regression |
+| `scripts/19_paths_tables.py` | Builds the result tables of the path experiments |
 
 `p2/README.md` describes the file formats and the first five steps in detail.
 
