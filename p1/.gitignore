@@ -1,0 +1,20 @@
+# Environment and caches
+.venv/
+.cache/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Regenerable data and intermediates (see scripts/00_download.py, 01_prepare.py, 02_run_seed.py)
+data/
+artifacts/
+logs/
+
+# Secrets / editor / OS
+.env
+.vscode/
+.idea/
+.claude/
+Thumbs.db
+.DS_Store

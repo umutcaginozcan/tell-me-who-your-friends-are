@@ -1,0 +1,12 @@
+data/
+models/
+cache/
+artifacts/
+results/
+figures/
+logs/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/

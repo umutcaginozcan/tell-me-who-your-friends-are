@@ -1,0 +1,22 @@
+dataset: spamassassin
+encoder: distilroberta-base
+max_len: 256
+train_bs: 16
+eval_bs: 128
+lr: 2.0e-5
+n_carriers: 600
+test_frac: 0.20
+val_frac: 0.04
+main_rate: 0.05
+sweep_rates: []
+main_seeds: [0, 1, 2, 3, 4]
+sweep_seeds: []
+knn_K: 64
+k: 10
+tau: 0.5
+n_targets_random: 150
+n_targets_rescued: 100
+n_candidates: 64
+n_max: 48
+tfidf_max_features: 50000
+lam: 0.7

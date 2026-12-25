@@ -1,0 +1,13 @@
+# torch must come from the CUDA 12.8 index (RTX 50xx):
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch
+transformers
+scikit-learn
+scipy
+numpy
+pandas
+pyarrow
+matplotlib
+pyyaml
+tqdm
+pytest

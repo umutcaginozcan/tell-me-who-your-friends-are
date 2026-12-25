@@ -1,0 +1,23 @@
+dataset: ceas08
+encoder: distilroberta-base
+max_len: 256
+train_bs: 16
+eval_bs: 128
+lr: 2.0e-5
+n_carriers: 2000        # ham held out of the experiment, raw material for injected mails
+n_spam_carriers: 1000   # spam held out, raw material of the reverse attack
+test_frac: 0.20
+val_frac: 0.02
+main_rate: 0.05
+sweep_rates: [0.01]
+main_seeds: [0, 1, 2, 3, 4]
+sweep_seeds: [0, 1, 2]
+knn_K: 64               # neighbours stored per node (>= largest k in ablations)
+k: 10                   # default neighbourhood size
+tau: 0.5
+n_targets_random: 150
+n_targets_rescued: 100  # extra targets the transformer alone misses but the graph catches
+n_candidates: 64        # injected mails crafted per target
+n_max: 48               # largest number of injected mails tried
+tfidf_max_features: 50000
+lam: 0.7                # graph weight in the main setting (BertGCN default; best on validation)
